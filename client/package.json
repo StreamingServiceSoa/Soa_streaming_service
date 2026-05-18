@@ -1,0 +1,13 @@
+{
+  "name": "streamflow-client",
+  "version": "1.0.0",
+  "description": "Test client for StreamFlow API",
+  "main": "test.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.3"
+  }
+}

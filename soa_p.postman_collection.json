@@ -1,0 +1,1251 @@
+{
+  "info": {
+    "_postman_id": "7b679d33-5657-4d92-8779-9fd2435a5984",
+    "name": "soa_p",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51819018",
+    "_collection_link": "https://go.postman.co/collection/51819018-7b679d33-5657-4d92-8779-9fd2435a5984?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:3000/api/users/register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"username\": \"alice\",\r\n  \"email\": \"alice@example.com\",\r\n  \"password\": \"password123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/users/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "users",
+            "register"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "http://localhost:3000/api/users/register",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"alice\",\r\n  \"email\": \"alice@example.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "register"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "173"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ad-gPqJ01BQVP1RbZuC8siIyoq62Cc\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:22:18 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"d93c27c4-b9e4-4dea-a29f-315b3fdab999\",\n    \"username\": \"alice\",\n    \"email\": \"alice@example.com\",\n    \"created_at\": \"2026-05-18T20:22:17.826Z\",\n    \"message\": \"User registered successfully\"\n}"
+        },
+        {
+          "name": "http://localhost:3000/api/users/register",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"syrine\",\r\n  \"email\": \"syrine@example.com\",\r\n  \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "register"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "175"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"af-0hWiRmsx+i2xe6P5EHRB2uwVLXE\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:25:32 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"7daec16c-9cf0-4d1b-b33a-9638b04335c7\",\n    \"username\": \"syrine\",\n    \"email\": \"syrine@example.com\",\n    \"created_at\": \"2026-05-18T20:25:32.119Z\",\n    \"message\": \"User registered successfully\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"alice@example.com\",\r\n    \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "login"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "277"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"115-oS5V4519jLsH+h0tRWQQC+UzWWQ\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:32:20 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"token\": \"ZDkzYzI3YzQtYjllNC00ZGVhLWEyOWYtMzE1YjNmZGFiOTk5OjE3NzkxMzYzNDA1Mzc=\",\n    \"message\": \"Login successful\",\n    \"user\": {\n        \"id\": \"d93c27c4-b9e4-4dea-a29f-315b3fdab999\",\n        \"username\": \"alice\",\n        \"email\": \"alice@example.com\",\n        \"created_at\": \"2026-05-18T20:22:17.826Z\",\n        \"message\": \"\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "453"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1c5-s/XLecNB4tEAgjhe1PHG1w2DmvY\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:31:29 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"users\": [\n        {\n            \"id\": \"7ce7f96d-028b-48d0-9547-08a025a12f9b\",\n            \"username\": \"alice\",\n            \"email\": \"alice@streamflow.io\",\n            \"created_at\": \"2026-05-18T17:56:08.919Z\",\n            \"message\": \"\"\n        },\n        {\n            \"id\": \"d93c27c4-b9e4-4dea-a29f-315b3fdab999\",\n            \"username\": \"alice\",\n            \"email\": \"alice@example.com\",\n            \"created_at\": \"2026-05-18T20:22:17.826Z\",\n            \"message\": \"\"\n        },\n        {\n            \"id\": \"7daec16c-9cf0-4d1b-b33a-9638b04335c7\",\n            \"username\": \"syrine\",\n            \"email\": \"syrine@example.com\",\n            \"created_at\": \"2026-05-18T20:25:32.119Z\",\n            \"message\": \"\"\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users/d93c27c4-b9e4-4dea-a29f-315b3fdab999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "d93c27c4-b9e4-4dea-a29f-315b3fdab999"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "145"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"91-eS6vrQzrOJfxaeHHQ9ER/IerR4E\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:33:14 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"d93c27c4-b9e4-4dea-a29f-315b3fdab999\",\n    \"username\": \"alice\",\n    \"email\": \"alice@example.com\",\n    \"created_at\": \"2026-05-18T20:22:17.826Z\",\n    \"message\": \"\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"alice_changeddd\",\r\n  \"email\": \"alice_new@example.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/d93c27c4-b9e4-4dea-a29f-315b3fdab999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "d93c27c4-b9e4-4dea-a29f-315b3fdab999"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "171"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ab-NJHTLfhwYSLrY25TynmyN1qrYBk\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:33:50 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"d93c27c4-b9e4-4dea-a29f-315b3fdab999\",\n    \"username\": \"alice_changeddd\",\n    \"email\": \"alice_new@example.com\",\n    \"created_at\": \"2026-05-18T20:22:17.826Z\",\n    \"message\": \"User updated\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users/d93c27c4-b9e4-4dea-a29f-315b3fdab999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "d93c27c4-b9e4-4dea-a29f-315b3fdab999"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "41"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"29-Rfbb6DO7SvRQ0IIKZ2R5Eiq/Bzg\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:34:19 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"User deleted\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Introduction à Node.js\",\r\n  \"description\": \"Cours complet Node.js\",\r\n  \"url\": \"https://stream.example.com/nodejs\",\r\n  \"genre\": \"Education\",\r\n  \"uploaded_by\": \"<USER_ID>\",\r\n  \"duration\": 3600\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/videos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "videos"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "295"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"127-Pz0H2HNw7I59rrd3BabbasKT1V8\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:34:49 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"4335173e-6850-4ad4-a823-92ba1be99855\",\n    \"title\": \"Introduction à Node.js\",\n    \"description\": \"Cours complet Node.js\",\n    \"url\": \"https://stream.example.com/nodejs\",\n    \"genre\": \"Education\",\n    \"uploaded_by\": \"<USER_ID>\",\n    \"duration\": 3600,\n    \"views\": 0,\n    \"created_at\": \"2026-05-18T20:34:49.256Z\",\n    \"message\": \"Video added\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/videos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "videos"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "830"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"33e-huMt/Ff7AmPP8jgwmKXJ2oIjFn0\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:35:27 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"videos\": [\n        {\n            \"id\": \"17abec0e-ac56-4a99-af6c-ed0afa24b069\",\n            \"title\": \"Node.js Microservices Tutorial (Updated)\",\n            \"description\": \"Updated description\",\n            \"url\": \"https://streamflow.io/videos/nodejs-ms.mp4\",\n            \"genre\": \"Education\",\n            \"uploaded_by\": \"7ce7f96d-028b-48d0-9547-08a025a12f9b\",\n            \"duration\": 3600,\n            \"views\": 1,\n            \"created_at\": \"2026-05-18T17:56:09.158Z\",\n            \"message\": \"\"\n        },\n        {\n            \"id\": \"4335173e-6850-4ad4-a823-92ba1be99855\",\n            \"title\": \"Introduction à Node.js\",\n            \"description\": \"Cours complet Node.js\",\n            \"url\": \"https://stream.example.com/nodejs\",\n            \"genre\": \"Education\",\n            \"uploaded_by\": \"<USER_ID>\",\n            \"duration\": 3600,\n            \"views\": 0,\n            \"created_at\": \"2026-05-18T20:34:49.256Z\",\n            \"message\": \"\"\n        },\n        {\n            \"id\": \"279d2eb4-9268-48ae-8bd9-b6f1dcc88593\",\n            \"title\": \"\",\n            \"description\": \"\",\n            \"url\": \"\",\n            \"genre\": \"\",\n            \"uploaded_by\": \"\",\n            \"duration\": 0,\n            \"views\": 0,\n            \"created_at\": \"2026-05-18T20:35:17.765Z\",\n            \"message\": \"\"\n        }\n    ],\n    \"total\": 3\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/videos/search?q=Node",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "videos",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "Node"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "643"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"283-HAdAVFED/iUCEI3UCzgStS7KcGA\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:36:01 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"videos\": [\n        {\n            \"id\": \"17abec0e-ac56-4a99-af6c-ed0afa24b069\",\n            \"title\": \"Node.js Microservices Tutorial (Updated)\",\n            \"description\": \"Updated description\",\n            \"url\": \"https://streamflow.io/videos/nodejs-ms.mp4\",\n            \"genre\": \"Education\",\n            \"uploaded_by\": \"7ce7f96d-028b-48d0-9547-08a025a12f9b\",\n            \"duration\": 3600,\n            \"views\": 1,\n            \"created_at\": \"2026-05-18T17:56:09.158Z\",\n            \"message\": \"\"\n        },\n        {\n            \"id\": \"4335173e-6850-4ad4-a823-92ba1be99855\",\n            \"title\": \"Introduction à Node.js\",\n            \"description\": \"Cours complet Node.js\",\n            \"url\": \"https://stream.example.com/nodejs\",\n            \"genre\": \"Education\",\n            \"uploaded_by\": \"<USER_ID>\",\n            \"duration\": 3600,\n            \"views\": 0,\n            \"created_at\": \"2026-05-18T20:34:49.256Z\",\n            \"message\": \"\"\n        }\n    ],\n    \"total\": 2\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/videos/17abec0e-ac56-4a99-af6c-ed0afa24b069",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "videos",
+                "17abec0e-ac56-4a99-af6c-ed0afa24b069"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "335"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"14f-Vj43YBrvBngvGTPbH55yH8nW/I4\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:36:50 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"17abec0e-ac56-4a99-af6c-ed0afa24b069\",\n    \"title\": \"Node.js Microservices Tutorial (Updated)\",\n    \"description\": \"Updated description\",\n    \"url\": \"https://streamflow.io/videos/nodejs-ms.mp4\",\n    \"genre\": \"Education\",\n    \"uploaded_by\": \"7ce7f96d-028b-48d0-9547-08a025a12f9b\",\n    \"duration\": 3600,\n    \"views\": 1,\n    \"created_at\": \"2026-05-18T17:56:09.158Z\",\n    \"message\": \"\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Node.js Avancé\",\r\n  \"description\": \"Microservices avec Node\",\r\n  \"genre\": \"Education\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/videos/17abec0e-ac56-4a99-af6c-ed0afa24b069",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "videos",
+                "17abec0e-ac56-4a99-af6c-ed0afa24b069"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "327"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"147-lNwzeroZvZJ3uqxf6KYL7JQBxYg\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:37:24 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"17abec0e-ac56-4a99-af6c-ed0afa24b069\",\n    \"title\": \"Node.js Avancé\",\n    \"description\": \"Microservices avec Node\",\n    \"url\": \"https://streamflow.io/videos/nodejs-ms.mp4\",\n    \"genre\": \"Education\",\n    \"uploaded_by\": \"7ce7f96d-028b-48d0-9547-08a025a12f9b\",\n    \"duration\": 3600,\n    \"views\": 1,\n    \"created_at\": \"2026-05-18T17:56:09.158Z\",\n    \"message\": \"Video updated\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/videos/17abec0e-ac56-4a99-af6c-ed0afa24b069",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "videos",
+                "17abec0e-ac56-4a99-af6c-ed0afa24b069"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "42"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"2a-E/bntHq3n8xoHTSMHg96eXXC7rg\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:37:48 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"Video deleted\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/videos/4335173e-6850-4ad4-a823-92ba1be99855/view",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "videos",
+                "4335173e-6850-4ad4-a823-92ba1be99855",
+                "view"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "296"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"128-dVhtEpF65/8nYmTTxFnYPsBkDXg\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:39:56 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"4335173e-6850-4ad4-a823-92ba1be99855\",\n    \"title\": \"Introduction à Node.js\",\n    \"description\": \"Cours complet Node.js\",\n    \"url\": \"https://stream.example.com/nodejs\",\n    \"genre\": \"Education\",\n    \"uploaded_by\": \"<USER_ID>\",\n    \"duration\": 3600,\n    \"views\": 1,\n    \"created_at\": \"2026-05-18T20:34:49.256Z\",\n    \"message\": \"View counted\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"user_id\": \"7daec16c-9cf0-4d1b-b33a-9638b04335c7\",\r\n  \"type\": \"new_video\",\r\n  \"title\": \"Nouvelle vidéo disponible\",\r\n  \"message\": \"Une nouvelle vidéo a été publiée.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/notifications",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "notifications"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "269"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"10d-f5QgnmndSWyQ/QrTrlETFd5vICE\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:41:49 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"d4c00f9b-f894-4a2f-95de-56d76ed0025b\",\n    \"user_id\": \"7daec16c-9cf0-4d1b-b33a-9638b04335c7\",\n    \"type\": \"new_video\",\n    \"title\": \"Nouvelle vidéo disponible\",\n    \"message\": \"Une nouvelle vidéo a été publiée.\",\n    \"read\": false,\n    \"created_at\": \"2026-05-18T20:41:49.410Z\",\n    \"status\": \"sent\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/notifications/7daec16c-9cf0-4d1b-b33a-9638b04335c7",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "notifications",
+                "7daec16c-9cf0-4d1b-b33a-9638b04335c7"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "573"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"23d-N+PnR/wzyejAYQ2z3TdxEDSuMIg\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:42:34 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"notifications\": [\n        {\n            \"id\": \"d4c00f9b-f894-4a2f-95de-56d76ed0025b\",\n            \"user_id\": \"7daec16c-9cf0-4d1b-b33a-9638b04335c7\",\n            \"type\": \"new_video\",\n            \"title\": \"Nouvelle vidéo disponible\",\n            \"message\": \"Une nouvelle vidéo a été publiée.\",\n            \"read\": false,\n            \"created_at\": \"2026-05-18T20:41:49.410Z\",\n            \"status\": \"ok\"\n        },\n        {\n            \"id\": \"d804ed54-96be-4af6-9f69-6549ab7ac9e7\",\n            \"user_id\": \"7daec16c-9cf0-4d1b-b33a-9638b04335c7\",\n            \"type\": \"welcome\",\n            \"title\": \"Welcome to StreamFlow!\",\n            \"message\": \"Hi syrine, your account has been created. Start watching now!\",\n            \"read\": false,\n            \"created_at\": \"2026-05-18T20:25:32.232Z\",\n            \"status\": \"ok\"\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/notifications/d4c00f9b-f894-4a2f-95de-56d76ed0025b/read",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "notifications",
+                "d4c00f9b-f894-4a2f-95de-56d76ed0025b",
+                "read"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "266"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"10a-8Ik+CSgssIgYFGhC5hN/2ijzYxU\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 18 May 2026 20:43:20 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"d4c00f9b-f894-4a2f-95de-56d76ed0025b\",\n    \"user_id\": \"7daec16c-9cf0-4d1b-b33a-9638b04335c7\",\n    \"type\": \"new_video\",\n    \"title\": \"Nouvelle vidéo disponible\",\n    \"message\": \"Une nouvelle vidéo a été publiée.\",\n    \"read\": true,\n    \"created_at\": \"2026-05-18T20:41:49.410Z\",\n    \"status\": \"ok\"\n}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+syntax = "proto3";
+
+package video;
+
+service VideoService {
+  rpc AddVideo (AddVideoRequest) returns (VideoResponse);
+  rpc GetVideo (GetVideoRequest) returns (VideoResponse);
+  rpc GetAllVideos (GetAllVideosRequest) returns (VideosListResponse);
+  rpc UpdateVideo (UpdateVideoRequest) returns (VideoResponse);
+  rpc DeleteVideo (DeleteVideoRequest) returns (DeleteVideoResponse);
+  rpc SearchVideos (SearchVideosRequest) returns (VideosListResponse);
+  rpc IncrementView (IncrementViewRequest) returns (VideoResponse);
+}
+
+message AddVideoRequest {
+  string title = 1;
+  string description = 2;
+  string url = 3;
+  string genre = 4;
+  string uploaded_by = 5;
+  int32 duration = 6;
+}
+
+message GetVideoRequest {
+  string id = 1;
+}
+
+message GetAllVideosRequest {
+  string genre = 1;
+  int32 page = 2;
+  int32 limit = 3;
+}
+
+message UpdateVideoRequest {
+  string id = 1;
+  string title = 2;
+  string description = 3;
+  string genre = 4;
+}
+
+message DeleteVideoRequest {
+  string id = 1;
+}
+
+message DeleteVideoResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+message SearchVideosRequest {
+  string query = 1;
+}
+
+message IncrementViewRequest {
+  string id = 1;
+}
+
+message VideoResponse {
+  string id = 1;
+  string title = 2;
+  string description = 3;
+  string url = 4;
+  string genre = 5;
+  string uploaded_by = 6;
+  int32 duration = 7;
+  int32 views = 8;
+  string created_at = 9;
+  string message = 10;
+}
+
+message VideosListResponse {
+  repeated VideoResponse videos = 1;
+  int32 total = 2;
+}

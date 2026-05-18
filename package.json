@@ -1,0 +1,13 @@
+{
+  "name": "streamflow",
+  "version": "1.0.0",
+  "description": "StreamFlow - Video Streaming Platform built with Microservices",
+  "scripts": {
+    "install:all": "cd api-gateway && npm install && cd ../user-service && npm install && cd ../video-service && npm install && cd ../notification-service && npm install && cd ../client && npm install",
+    "start:gateway": "cd api-gateway && npm start",
+    "start:user": "cd user-service && npm start",
+    "start:video": "cd video-service && npm start",
+    "start:notification": "cd notification-service && npm start",
+    "test:client": "cd client && npm test"
+  }
+}
